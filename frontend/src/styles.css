@@ -1,0 +1,42 @@
+/* ============================== DESIGN TOKENS ==============================
+   Subject: a toolkit for grassroots makers turning a craft into a business.
+   Palette: workshop ledger — parchment paper, iron-ink text, turmeric accent
+   (warmth, spice-trade commerce) + deep teal (trust, growth) as counter-accent.
+   Type: Zilla Slab (signage/ledger display), Inter (body), IBM Plex Mono (data).
+============================================================================ */
+:root {
+  --paper: #f3ecdc;
+  --paper-deep: #eae1cc;
+  --ink: #2b2419;
+  --ink-soft: #5b5140;
+  --rule: #d8cba8;
+  --mustard: #c1892e;
+  --mustard-deep: #9c6b1e;
+  --teal: #1f5c54;
+  --teal-deep: #153f39;
+  --brick: #a8452f;
+  --card: #fbf8f0;
+  --white: #fffdf8;
+
+  --font-display: "Zilla Slab", serif;
+  --font-body: "Inter", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+.font-mono {
+  font-family: var(--font-mono);
+}

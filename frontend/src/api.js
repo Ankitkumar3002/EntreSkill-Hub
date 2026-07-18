@@ -1,6 +1,8 @@
 // Thin fetch wrapper around the EntreSkill-Hub backend REST API.
 // Dev server proxies /api -> http://localhost:4000 (see vite.config.js).
 
+const API_BASE = import.meta.env.VITE_API_URL || "";
+
 async function request(method, url, body) {
   const headers = {};
   if (body) headers["Content-Type"] = "application/json";
@@ -8,7 +10,7 @@ async function request(method, url, body) {
   const token = localStorage.getItem("token");
   if (token) headers["Authorization"] = `Bearer ${token}`;
 
-  const res = await fetch(url, {
+  const res = await fetch(`${API_BASE}${url}`, {
     method,
     headers: Object.keys(headers).length > 0 ? headers : undefined,
     body: body ? JSON.stringify(body) : undefined,
